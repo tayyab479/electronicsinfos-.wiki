@@ -19,3 +19,4 @@ today we discuss the
 1. 1. 1. Oil pumps
 1. 1. 1. Transformer insulation
 If you need more information you [Read more]# **(https://www.electronicsinfos.com/2022/07/16-main-parts-of-electrical-power.html)**
+or [website](https://www.electronicsinfos.com/)
